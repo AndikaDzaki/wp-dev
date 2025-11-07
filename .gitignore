@@ -1,0 +1,16 @@
+# Abaikan file konfigurasi yang berisi password database
+wp-config.php
+
+# Abaikan file-file upload-an pengguna
+wp-content/uploads/
+
+# Abaikan folder cache dan upgrade
+wp-content/cache/
+wp-content/upgrade/
+
+# Abaikan file .htaccess
+.htaccess
+
+# Abaikan file sistem operasi
+.DS_Store
+Thumbs.db
